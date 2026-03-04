@@ -1,0 +1,6 @@
+input=input("Enter the input: ").lower()
+print(input)
+second_input=input("Enter the second input: ").lower()
+print(second_input)
+third_input=input("Enter the third input: ").lower()
+print(third_input)
